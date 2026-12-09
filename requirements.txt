@@ -1,0 +1,4 @@
+pandas 
+numpy 
+seaborn
+-e .       # It will redirect to setup.py file as well instead of separately installing it
