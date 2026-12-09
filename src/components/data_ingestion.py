@@ -1,0 +1,1 @@
+# Regarding reading the data from any source(external db,downloaded csv files etc)
