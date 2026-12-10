@@ -1,4 +1,6 @@
 pandas 
 numpy 
 seaborn
+matplotlib
+scikit-learn
 -e .       # It will redirect to setup.py file as well instead of separately installing it
